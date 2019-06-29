@@ -1,1 +1,5 @@
 ![Набросок главного меню](https://i.imgur.com/mksP8jg.jpg)
+![Верхнее меню](https://i.imgur.com/vWrvkHs.jpg)
+![Создание МОГ](https://i.imgur.com/egpwsT5.jpg)
+![???](https://i.imgur.com/GE8yBkf.jpg)
+![Вызывайте отдел меметиков для расшифровки](https://i.imgur.com/EvV0i7o.jpg)
