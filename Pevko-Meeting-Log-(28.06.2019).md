@@ -1,0 +1,1 @@
+![Набросок главного меню](https://drive.google.com/file/d/12oY0QFvbasWoDPpZpNnUcFMGIpUIP08T/view?usp=sharing)
