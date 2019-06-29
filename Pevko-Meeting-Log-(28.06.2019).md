@@ -1,1 +1,1 @@
-![Набросок главного меню](https://drive.google.com/file/d/12oY0QFvbasWoDPpZpNnUcFMGIpUIP08T)
+![Набросок главного меню](https://i.imgur.com/mksP8jg.jpg)
